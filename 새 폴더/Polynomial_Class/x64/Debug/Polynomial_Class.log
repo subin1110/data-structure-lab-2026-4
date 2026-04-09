@@ -1,6 +1,0 @@
-﻿  Polynomial.cpp
-C:\Users\박수빈\Desktop\데구조\Polynomial_Class\Polynomial.h(1,1): warning C4819: 현재 코드 페이지(949)에서 표시할 수 없는 문자가 파일에 들어 있습니다. 데이터가 손실되지 않게 하려면 해당 파일을 유니코드 형식으로 저장하십시오.
-  (소스 파일 'Polynomial.cpp'을(를) 컴파일하는 중)
-  
-C:\Users\박수빈\Desktop\데구조\Polynomial_Class\Polynomial.cpp(4,6): warning C4326: 'main'의 반환 형식이 'int'이어야 하는데 'void'입니다.
-  Polynomial_Class.vcxproj -> C:\Users\박수빈\Desktop\데구조\Lec04_Array_Class\x64\Debug\Polynomial_Class.exe
