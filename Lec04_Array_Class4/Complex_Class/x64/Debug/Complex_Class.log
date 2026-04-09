@@ -1,0 +1,7 @@
+﻿  모듈 종속성의 소스를 검사하는 중...
+  Complex.h
+  컴파일하는 중...
+  Complex.h
+  Complex.cpp
+C:\Users\박수빈\Desktop\데구조\Complex_Class\Complex.cpp(3,6): warning C4326: 'main'의 반환 형식이 'int'이어야 하는데 'void'입니다.
+  Complex_Class.vcxproj -> C:\Users\박수빈\Desktop\데구조\Lec04_Array_Class\x64\Debug\Complex_Class.exe
